@@ -227,7 +227,7 @@ export default function ExecutiveSupportStudio() {
             Elite Virtual Operations
           </span>
           <h1 className="font-['Poppins'] font-light text-4xl md:text-6xl tracking-tight leading-[1.15] mb-8 max-w-4xl mx-auto">
-            Caliber support engineered for{" "}
+            Wambui (bobo) support engineered for{" "}
             <span className="font-semibold text-[#FFFFFF]">
               visionary founders
             </span>{" "}
